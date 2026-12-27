@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12 terim</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0c10; }
+  canvas { display: block; }
+  #bilgi { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); display: flex; gap: 6px;
+    align-items: center; font: 600 15px system-ui, sans-serif; color: #fff; white-space: nowrap; }
+  #bilgi a, #bilgi span { padding: 10px 14px; border-radius: 10px; background: #000a; color: #fff; text-decoration: none; }
+</style>
+<div id="bilgi"></div>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"
+} }
+</script>
+<script type="module" src="./main.js"></script>
+</html>
